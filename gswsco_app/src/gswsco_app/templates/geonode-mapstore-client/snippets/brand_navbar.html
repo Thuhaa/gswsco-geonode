@@ -1,0 +1,15 @@
+{% extends "geonode-mapstore-client/snippets/brand_navbar.html" %}
+{% load static %}
+{% block extra_style %}
+<style>
+ #gn-brand-navbar {
+   background: transparent;
+   background-size: 300px 70px;
+   background-position: left center;
+   background-position-x: 100px;
+ }
+</style>
+{% endblock %}
+{% block logo_src %}
+{% static 'img/GoalSpatial2-01.png' %}
+{% endblock %}
